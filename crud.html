@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    input[type="text"], 
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    input[type="button"] {
+      background: #007BFF;
+      color: #fff;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+      width: 100%;
+    }
+
+    input[type="button"]:hover {
+      background: #0056b3;
+    }
+
+    table {
+      width: 90%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: #007BFF;
+      color: white;
+      font-size: 15px;
+    }
+
+    tr:hover {
+      background: #f1f1f1;
+    }
+
+    td button {
+      background: #28a745;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      margin: 2px;
+    }
+
+    td button:hover {
+      opacity: 0.85;
+    }
+
+    td .delete {
+      background: #dc3545;
+    }
+  </style>
+</head>
+<body>
+    <form action="#" method="post" name="frm">
+        <input type="hidden" name="id" id="id" >
+        <label for="">Name:</label>
+        <input type="text" name="name" id="name"><br><br>
+        <label for="">Age:</label>
+        <input type="number" name="age" id="age"><br><br>
+        <label for="">Salary:</label>
+        <input type="number" name="salary" id="salary"><br><br>
+        <input type="button" value="Save Data" onclick="saveData()">
+    </form><br>
+    <br>
+    <table border="2">
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Salary</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="alldata"></tbody>
+    </table>
+    <script src="crud.js"></script>
+</body>
+</html>
